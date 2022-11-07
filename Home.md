@@ -1,6 +1,14 @@
 Welcome to the Java-Assignment wiki!
 
-Here are all the **Screenshots** for each options.
+Here are all the **Screenshots** and details of each option.
+# INTRODUCTION
+The music application provides details about the song name, their respective artist and the play count.
+# Features
+- Adding a song
+- Deleting a song
+- Printing a song after deleting.
+# Testing 
+The screenshot shows the output of the above-mentioned features. 
 
 **Option 1: Add New Song**
 
